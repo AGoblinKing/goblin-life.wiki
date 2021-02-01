@@ -1,5 +1,3 @@
-# How do I link my friends my current world?
-Goblin.Life worlds are super duper shareable. Copy and pasta from the main menu and drop that into a browser or Goblin.Life Client!
+Welcome to the Goblin.Life Academy of Fine Imagination!
 
-[[https://github.com/agoblinking/goblin-life-content/blob/main/shareable.gif]]
-
+On the right sidebar you'll find topics focused on expanding your Fine Imagination within Goblin.Life
