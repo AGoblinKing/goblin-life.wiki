@@ -1,4 +1,4 @@
-### Remix these fine travel destinations 
+### Re-Imagine these fine travel destinations 
 Created by A Goblin King during a Stream they're intertwined into a Weave of a Maze.
 
 ## The Lovely Crossroad Hill
