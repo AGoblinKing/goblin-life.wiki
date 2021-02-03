@@ -1,6 +1,11 @@
 ### Re-Imagine these fine travel destinations 
 Created by A Goblin King during a Stream they're intertwined into a Weave of a Maze.
 
+## The Fiery Desolation
+[STATIC](https://goblin.life/desolation) | [SANDBOX](https://goblin.life/sandbox/desolation)
+
+[[https://github.com/agoblinking/goblin-life-content/blob/main/desolation.gif]]
+
 ## The Lovely Crossroad Hill
 [STATIC](https://goblin.life/github/agoblinking/goblin-life/crossroads) | [SANDBOX](https://goblin.life/sandbox/github/agoblinking/goblin-life/crossroads)
 
