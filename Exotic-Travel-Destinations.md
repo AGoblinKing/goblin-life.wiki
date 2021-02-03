@@ -1,5 +1,5 @@
 ### Re-Imagine these fine travel destinations 
-Created by A Goblin King during a Stream they're intertwined into a Weave of a Maze.
+Created by A Goblin King during a Stream they're intertwined into a Weave of a**maze**ment!
 
 ## The Fiery Desolation
 [STATIC](https://goblin.life/desolation) | [SANDBOX](https://goblin.life/sandbox/desolation)
