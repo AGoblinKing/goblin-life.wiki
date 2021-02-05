@@ -7,7 +7,7 @@ If you still seek assistance try:
 
  - [Adventure Board](https://github.com/AGoblinKing/goblin-life/discussions) for other Dreamers to help you.
  - [Court](https://github.com/AGoblinKing/goblin-life/issues) for petitioning A Goblin King.
- - [Exotic Travel](Exotic Travel Destinations) for easing the boredom.
+ - [Exotic Travel](https://github.com/AGoblinKing/goblin-life/wiki/Exotic-Travel-Destinations) for easing the boredom.
 
 For your first lesson, adding `sandbox/` in front of any Link will whisk you off to a sandbox of the source .Goblin
 
