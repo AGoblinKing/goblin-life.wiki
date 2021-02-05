@@ -2,8 +2,7 @@
 
 On the right sidebar you'll find topics focused on expanding your Fine Imagination within Goblin.Life
 
-
-If you still seek assistance try:
+These other destinations can be quite helpful: 
 
  - [Adventure Board](https://github.com/AGoblinKing/goblin-life/discussions) for other Dreamers to help you.
  - [Court](https://github.com/AGoblinKing/goblin-life/issues) for petitioning A Goblin King.
