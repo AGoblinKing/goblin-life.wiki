@@ -1,5 +1,7 @@
 ### Re-Imagine these fine travel destinations 
-Created by A Goblin King during #30minutemap; A**maze**ment, find your way through the tendrils of Gateways!
+Created by A Goblin King during #30minutemap; 
+
+A**maze**ment A**waits**, find your way through the tendrils of Gateways!
 
 ## The Fiery Desolation
 [STATIC](https://goblin.life/desolation) | [SANDBOX](https://goblin.life/sandbox/desolation)
