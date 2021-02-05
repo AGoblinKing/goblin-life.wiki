@@ -3,6 +3,11 @@ Created by A Goblin King during #30minutemap;
 
 A**maze**ment A**waits**, find your way through the tendrils of Gateways!
 
+## The Island Fortress of GoldenKnight
+[STATIC](https://goblin.life/goldenknight | [SANDBOX](https://goblin.life/sandbox/goldenknight)
+
+[[https://github.com/agoblinking/goblin-life-content/blob/main/goldenknights 2.gif]]
+
 ## The Fiery Desolation
 [STATIC](https://goblin.life/desolation) | [SANDBOX](https://goblin.life/sandbox/desolation)
 
