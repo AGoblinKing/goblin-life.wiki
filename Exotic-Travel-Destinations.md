@@ -6,6 +6,8 @@ A**maze**ment A**waits**, find your way through the tendrils of Gateways!
 ## The Dinosaur Filled Fields of RaptorTown
 [STATIC](https://goblin.life/raptortown) | [SANDBOX](https://goblin.life/sandbox/raptortown) 
 
+[[https://github.com/agoblinking/goblin-life-content/blob/main/raptortown.gif]]
+
 ## The Island Fortress of GoldenKnight
 [STATIC](https://goblin.life/goldenknight) | [SANDBOX](https://goblin.life/sandbox/goldenknight) | [TIMELAPSE](https://www.youtube.com/watch?v=8ifneMWzneU)
 
