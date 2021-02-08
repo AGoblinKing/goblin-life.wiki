@@ -4,7 +4,7 @@ Created by A Goblin King during #30minutemap;
 A**maze**ment A**waits**, find your way through the tendrils of Gateways!
 
 ## The Dinosaur Filled Fields of RaptorTown
-[STATIC](https://goblin.life/raptortown) | [SANDBOX](https://goblin.life/sandbox/raptortown) 
+[STATIC](https://goblin.life/raptortown) | [SANDBOX](https://goblin.life/sandbox/raptortown) | [TIMELAPSE](https://youtu.be/J4TOrxWP56w)
 
 [[https://github.com/agoblinking/goblin-life-content/blob/main/raptortown.gif]]
 
