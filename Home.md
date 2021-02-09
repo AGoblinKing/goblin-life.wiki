@@ -10,4 +10,7 @@ These other destinations can be quite helpful:
 
 For your first lesson, adding `sandbox/` in front of any Link will whisk you off to a sandbox of the source .Goblin
 
-[[https://github.com/agoblinking/goblin-life-content/blob/main/remixable.gif]]
+## The Dinosaur Filled Fields of RaptorTown
+[STATIC](https://goblin.life/raptortown) | [SANDBOX](https://goblin.life/sandbox/raptortown) | [TIMELAPSE](https://youtu.be/J4TOrxWP56w)
+
+[[https://github.com/agoblinking/goblin-life-content/blob/main/raptortown.gif]]
