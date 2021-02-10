@@ -1,6 +1,6 @@
 ## `THE DREAMINOMICON`
 
-Expand your `FINE IMAGINATION` with the detailed sorcery on the right appendix.
+*Expand your `FINE IMAGINATION` with the detailed sorcery on the right appendix.*
 
 ## `CHAPTERS`
  - [ ] [BOARD](https://github.com/AGoblinKing/goblin-life/discussions) a hall of fellow `DREAMERS`
