@@ -3,9 +3,9 @@
 On the right sidebar you'll find topics focused on expanding your `FINE IMAGINATION`
 
 ## `CURRICULUM`
- - [ ] [BOARD](https://github.com/AGoblinKing/goblin-life/discussions) a hall of fellow `DREAMER`s
+ - [ ] [BOARD](https://github.com/AGoblinKing/goblin-life/discussions) a hall of fellow `DREAMERS`
  - [ ] [COURT](https://github.com/AGoblinKing/goblin-life/issues) petition `A Goblin King`
- - [ ] [NEXUS](https://github.com/AGoblinKing/goblin-life/wiki/Exotic-Travel-Destinations) for exotic travel `GATE`s
+ - [ ] [NEXUS](https://github.com/AGoblinKing/goblin-life/wiki/Exotic-Travel-Destinations) for exotic travel `GATES`
 
 For your first lesson, adding `DREAM/` in front of any `LINK` will open a `GATE` to an editable `DREAM` of the source `SAVE`
 
