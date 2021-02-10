@@ -1,4 +1,4 @@
-## Welcome to the Academy of `FINE IMAGINATION`!
+## `ACADEMY OF FINE IMAGINATION`!
 
 On the right sidebar you'll find topics focused on expanding your `FINE IMAGINATION`
 
