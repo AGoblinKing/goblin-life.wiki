@@ -2,7 +2,7 @@
 
 On the right sidebar you'll find topics focused on expanding your `FINE IMAGINATION`
 
-`WINGS`
+## CURRICULUM
  - [ ] [BOARD](https://github.com/AGoblinKing/goblin-life/discussions) for other Dreamers to help you.
  - [ ] [COURT](https://github.com/AGoblinKing/goblin-life/issues) for petitioning A Goblin King.
  - [ ] [NEXUS](https://github.com/AGoblinKing/goblin-life/wiki/Exotic-Travel-Destinations) for exotic travel destinations.
