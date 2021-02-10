@@ -11,6 +11,8 @@ Expand your `FINE IMAGINATION` with the detailed sorcery on the right appendix.
 *Adding `DREAM/` in front of any `LINK` will open a `GATE` to an editable `DREAM` of the source `SAVE`*
 
 ## `RAPTORTOWN`
+*Raptors are pack animals and rarely travel alone.*
+
 [SURREAL](https://goblin.life/raptortown) | [DREAM](https://goblin.life/sandbox/raptortown) | [TIMELAPSE](https://youtu.be/J4TOrxWP56w)
 
 [[https://github.com/agoblinking/goblin-life-content/blob/main/raptortown.gif]]
