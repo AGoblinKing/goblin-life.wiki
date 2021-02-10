@@ -7,7 +7,7 @@ On the right sidebar you'll find topics focused on expanding your `FINE IMAGINAT
  - [COURT](https://github.com/AGoblinKing/goblin-life/issues) for petitioning A Goblin King.
  - [NEXUS](https://github.com/AGoblinKing/goblin-life/wiki/Exotic-Travel-Destinations) for easing the boredom.
 
-For your first lesson, adding `dream/` in front of any `LINK` will whisk you off to an editable `DREAM` of the source `SAVE`
+For your first lesson, adding `DREAM/` in front of any `LINK` will open a `GATE` to an editable `DREAM` of the source `SAVE`
 
 ## The Dinosaur Filled Fields of RaptorTown
 [SURREAL](https://goblin.life/raptortown) | [DREAM](https://goblin.life/sandbox/raptortown) | [TIMELAPSE](https://youtu.be/J4TOrxWP56w)
