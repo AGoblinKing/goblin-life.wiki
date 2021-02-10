@@ -1,8 +1,8 @@
-## `ACADEMY OF FINE IMAGINATION`
+## `THE DREAMINOMICON`
 
-On the right sidebar you'll find topics focused on expanding your `FINE IMAGINATION`
+Expand your `FINE IMAGINATION` with the detailed sorcery on the right appendix.
 
-## `CURRICULUM`
+## `CHAPTERS`
  - [ ] [BOARD](https://github.com/AGoblinKing/goblin-life/discussions) a hall of fellow `DREAMERS`
  - [ ] [COURT](https://github.com/AGoblinKing/goblin-life/issues) petition `A Goblin King`
  - [ ] [NEXUS](https://github.com/AGoblinKing/goblin-life/wiki/Exotic-Travel-Destinations) for exotic travel `GATES`
