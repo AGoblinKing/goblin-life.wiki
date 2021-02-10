@@ -10,6 +10,6 @@ On the right sidebar you'll find topics focused on expanding your `FINE IMAGINAT
 For your first lesson, adding `dream/` in front of any `LINK` will whisk you off to an editable `DREAM` of the source `SAVE`
 
 ## The Dinosaur Filled Fields of RaptorTown
-[STATIC](https://goblin.life/raptortown) | [SANDBOX](https://goblin.life/sandbox/raptortown) | [TIMELAPSE](https://youtu.be/J4TOrxWP56w)
+[SURREAL](https://goblin.life/raptortown) | [DREAM](https://goblin.life/sandbox/raptortown) | [TIMELAPSE](https://youtu.be/J4TOrxWP56w)
 
 [[https://github.com/agoblinking/goblin-life-content/blob/main/raptortown.gif]]
