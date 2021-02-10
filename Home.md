@@ -1,14 +1,13 @@
-## Welcome to the Academy of Fine Imagination!
+## Welcome to the Academy of `FINE IMAGINATION`!
 
-On the right sidebar you'll find topics focused on expanding your Fine Imagination within Goblin.Life
+On the right sidebar you'll find topics focused on expanding your `FINE IMAGINATION`
 
-These other destinations can be quite helpful: 
+`WINGS`
+ - [BOARD](https://github.com/AGoblinKing/goblin-life/discussions) for other Dreamers to help you.
+ - [COURT](https://github.com/AGoblinKing/goblin-life/issues) for petitioning A Goblin King.
+ - [NEXUS](https://github.com/AGoblinKing/goblin-life/wiki/Exotic-Travel-Destinations) for easing the boredom.
 
- - [Adventure Board](https://github.com/AGoblinKing/goblin-life/discussions) for other Dreamers to help you.
- - [Court](https://github.com/AGoblinKing/goblin-life/issues) for petitioning A Goblin King.
- - [Exotic Travel](https://github.com/AGoblinKing/goblin-life/wiki/Exotic-Travel-Destinations) for easing the boredom.
-
-For your first lesson, adding `sandbox/` in front of any Link will whisk you off to a sandbox of the source .Goblin
+For your first lesson, adding `dream/` in front of any `LINK` will whisk you off to an editable `DREAM` of the source `SAVE`
 
 ## The Dinosaur Filled Fields of RaptorTown
 [STATIC](https://goblin.life/raptortown) | [SANDBOX](https://goblin.life/sandbox/raptortown) | [TIMELAPSE](https://youtu.be/J4TOrxWP56w)
