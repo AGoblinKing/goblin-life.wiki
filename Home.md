@@ -13,8 +13,8 @@
 ## `QUICKEST OF STARTS`
 [![Alt text](https://img.youtube.com/vi/UP5jfrvzySE/0.jpg)](https://www.youtube.com/watch?v=UP5jfrvzySE)
 
-## `RAPTORTOWN`
+## `RAPTORTOWN` 
 [[https://github.com/agoblinking/goblin-life-content/blob/main/raptortown.gif]]
 *Raptors are pack animals and rarely travel alone.*
 
-[SURREAL](https://goblin.life/raptortown) | [DREAM](https://goblin.life/sandbox/raptortown) | [TIMELAPSE](https://youtu.be/J4TOrxWP56w)
+[SURREAL](https://goblin.life/raptortown) | [DREAM](https://goblin.life/dream/raptortown) | [TIMELAPSE](https://youtu.be/J4TOrxWP56w)
