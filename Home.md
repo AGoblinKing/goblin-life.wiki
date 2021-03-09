@@ -6,8 +6,6 @@
  - [ ] [BOARD](https://github.com/AGoblinKing/goblin-life/discussions) a hall of fellow `DREAMERS`
  - [ ] [COURT](https://github.com/AGoblinKing/goblin-life/issues) petition `A Goblin King`
  - [ ] [NEXUS](https://github.com/AGoblinKing/goblin-life/wiki/Exotic-Travel-Destinations) for exotic travel `GATES`
- - [ ] [DISCORD](https://discord.com/invite/47crERxRzj) beyond the `GATES` of `GOBLIN.LIFE` lays a land of chaos and chat
- - [ ] [STEAM](https://store.steampowered.com/app/552180/GoblinLife/) for increased power use the `STEAM` Client, available both as a `DEMO` and `DREAMER` version. `DREAMER` integrates with `STEAM` to allow easy sharing of `DREAMS` and finding `FRIENDS`.
 
 *Adding `DREAM/` in front of any `LINK` will open a `GATE` to an editable `DREAM` of the source `SAVE`*
 
