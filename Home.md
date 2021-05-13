@@ -3,7 +3,6 @@
 *Expand your `FINE IMAGINATION` with the detailed sorcery on the right appendix.*
 
 ## `CHAPTERS`
- - [ ] [BOARD](https://github.com/AGoblinKing/goblin-life/discussions) a hall of fellow `DREAMERS`
  - [ ] [COURT](https://github.com/AGoblinKing/goblin-life/issues) petition `A Goblin King`
  - [ ] [NEXUS](https://github.com/AGoblinKing/goblin-life/wiki/Exotic-Travel-Destinations) for exotic travel `GATES`
 
